@@ -1,0 +1,26 @@
+# Build output
+/build/
+/dist/
+
+# NetBeans
+nbproject/private/
+nbproject/Makefile-*.mk
+nbproject/Package-*.bash
+
+# Eclipse metadata (auto-generated)
+.classpath
+.project
+.settings/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
